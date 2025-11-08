@@ -1,0 +1,83 @@
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background-color: #cffdd2;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    margin-bottom: 15px;
+
+    transition:
+        transform 0.2s ease-in-out,
+        box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.user-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.user-card--adult {
+    border-left: 5px solid #3b45ff;
+    background-color: #c7d4fb;
+}
+
+.user-card__photo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f0f0f0;
+}
+
+.user-card__info {
+    flex-grow: 1;
+}
+
+.user-card__info h3 {
+    margin: 0 0 5px 0;
+    color: #333333;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.user-card__info p {
+    margin: 3px 0;
+    color: #666666;
+    font-size: 0.95rem;
+}
+
+.user-card__info p strong {
+    color: #444444;
+}
+
+.user-card__hobbies {
+    margin-top: 10px;
+}
+
+.user-card__hobbies strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #444444;
+}
+
+.user-card__hobbies ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.user-card__hobbies li {
+    background-color: #35006e;
+    color: #abfffc;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
